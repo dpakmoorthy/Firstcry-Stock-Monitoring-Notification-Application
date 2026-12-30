@@ -1,11 +1,15 @@
 {
-  "generation": 3,
+  "generation": 4,
   "schema_version": 1,
   "state": {
+    "hot-wheels-mazda-rx-3-600030_600030": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    },
     "hotwheels-skyline-ht-2000gt-600030_600030": {
       "delivery": {},
       "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-30T12:16:47.279915+00:00"
+  "updated_at": "2026-12-30T12:16:51.850335+00:00"
 }
