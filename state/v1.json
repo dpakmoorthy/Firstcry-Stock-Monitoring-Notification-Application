@@ -1,11 +1,6 @@
 {
-  "generation": 1,
+  "generation": 2,
   "schema_version": 1,
-  "state": {
-    "hotwheels-skyline-ht-2000gt_600030": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    }
-  },
-  "updated_at": "2026-12-30T12:02:46.183498+00:00"
+  "state": {},
+  "updated_at": "2026-12-30T12:16:45.652943+00:00"
 }
