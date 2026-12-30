@@ -1,3 +1,7 @@
 schema_version: 1
-products: []
+products:
+  - id: hotwheels-skyline-ht-2000gt
+    title: Hot Wheels Nissan Skyline HT 2000GT
+    url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail
+    pincode: "600030"
 delay_between_requests: 3
