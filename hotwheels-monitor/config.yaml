@@ -5,7 +5,7 @@ products:
     url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail
     pincode: 600030
   - id: hot-wheels-mazda-rx-3-600030
-    title: Hot Wheels Nissan Skyline HT 2000GT
+    title: Hot Wheels Mazda RX 3
     url: https://www.firstcry.com/hot-wheels/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise/25045658/product-detail
     pincode: 600030
 delay_between_requests: 3
